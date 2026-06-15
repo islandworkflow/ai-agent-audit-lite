@@ -17,7 +17,7 @@ The lite version checks six visible foundation layers:
 
 ## What It Does Not Check
 
-The full paid audit covers deeper operational layers that usually need human review:
+The paid human-reviewed audit covers deeper operational layers that usually need interpretation:
 
 - Context doctrine and agent instructions
 - Durable memory architecture
@@ -50,6 +50,32 @@ The command writes:
 ```bash
 python3 audit_lite.py --target examples/healthy-workspace --out .tmp/healthy
 python3 audit_lite.py --target examples/messy-workspace --out .tmp/messy
+```
+
+## Example Report
+
+A workspace with missing operating layers produces a report like this:
+
+```md
+# Agent System Audit Lite Report
+
+- Score: 2/9 (0.222, high risk)
+
+## Layer Scores
+
+- `automation-structure`: 0/1 (0.0)
+- `basic-secret-hygiene`: 2/3 (0.667)
+- `documentation`: 0/1 (0.0)
+- `project-foundation`: 0/2 (0.0)
+- `tooling-inventory`: 0/1 (0.0)
+- `verification-basics`: 0/1 (0.0)
+
+## Findings
+
+- **FAIL** `readme-present` [project-foundation] README or project overview exists: 0/3 candidates found
+  - Recommendation: Add a short README that explains what this project is, how to run it, and where key files live.
+- **FAIL** `verification-path-present` [verification-basics] Tests, smoke checks, or validation commands exist: exit 1
+  - Recommendation: Document at least one smoke test, lint, typecheck, build, or inspection command agents can run before claiming work is done.
 ```
 
 ## Human-Reviewed Audit
