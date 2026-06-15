@@ -52,11 +52,11 @@ python3 audit_lite.py --target examples/healthy-workspace --out .tmp/healthy
 python3 audit_lite.py --target examples/messy-workspace --out .tmp/messy
 ```
 
-## Full Audit
+## Human-Reviewed Audit
 
-This free tool gives you a lightweight self-check. If you want a human-reviewed audit with a prioritized roadmap for your AI workflow, agent system, or automation setup, book the full service here:
+Want a deeper review? This free tool checks basic agent readiness. For a human-reviewed audit with prioritized findings, risk notes, and a practical improvement roadmap for your AI workflow, agent system, or automation setup, book the Agent System Audit on Fiverr:
 
-`TODO: add Fiverr gig link`
+[Book the Agent System Audit on Fiverr](https://www.fiverr.com/s/akr8ara)
 
 ## Safety
 

@@ -316,7 +316,7 @@ def markdown_report(report: dict[str, Any]) -> str:
         lines += [
             "## Next Step",
             "",
-            "Review the failed checks first. If you want a human-reviewed diagnosis and prioritized roadmap, book the full audit service linked in the project README.",
+            "Review the failed checks first. If you want a human-reviewed diagnosis, risk notes, and prioritized roadmap, book the audit service linked in the project README.",
             "",
         ]
     return "\n".join(lines)
