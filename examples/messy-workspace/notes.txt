@@ -1,0 +1,1 @@
+This fixture intentionally lacks the basic operating layers checked by the lite audit.

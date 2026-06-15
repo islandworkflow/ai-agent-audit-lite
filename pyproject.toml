@@ -1,0 +1,6 @@
+[project]
+name = "agent-system-audit-lite"
+version = "0.1.0"
+description = "Free read-only lite audit for AI workflow and agent-system readiness."
+requires-python = ">=3.10"
+license = { text = "MIT" }

@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*
+.DS_Store
+__pycache__/
+.pytest_cache/
+.tmp/
+reports/
